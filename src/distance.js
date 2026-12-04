@@ -1,9 +1,9 @@
-const { distanceInWords, distanceInWordsStrict } = require('date-fns');
+const { formatDistance, formatDistanceStrict } = require('date-fns');
 
-const sinceText = (from, to) => distanceInWords(from, to);
+const sinceText = (from, to) => formatDistance(to, from);
 
-const sinceTextWithSuffix = (from, to) => distanceInWords(from, to, { addSuffix: true });
+const sinceTextWithSuffix = (from, to) => formatDistance(to, from, { addSuffix: true });
 
-const exactGap = (from, to) => distanceInWordsStrict(from, to);
+const exactGap = (from, to) => formatDistanceStrict(to, from, { roundingMethod: 'floor' });
 
 module.exports = { sinceText, sinceTextWithSuffix, exactGap };

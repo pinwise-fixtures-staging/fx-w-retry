@@ -1,7 +1,4 @@
-const addDays = require('date-fns/add_days');
-const addMonths = require('date-fns/add_months');
-const isWeekend = require('date-fns/is_weekend');
-const lastDayOfMonth = require('date-fns/last_day_of_month');
+const { addDays, addMonths, isWeekend, lastDayOfMonth } = require('date-fns');
 
 const dueDate = (invoiceDate, days) => addDays(invoiceDate, days);
 
