@@ -1,8 +1,8 @@
-const { parse, isValid } = require('date-fns');
+const { parseISO, isValid } = require('date-fns');
 
 /** Reads a day written as 2024-01-15 into a local date. */
-const readDay = (text) => parse(text);
+const readDay = (text) => parseISO(text);
 
-const isRealDay = (text) => isValid(parse(text));
+const isRealDay = (text) => isValid(parseISO(text));
 
 module.exports = { readDay, isRealDay };
